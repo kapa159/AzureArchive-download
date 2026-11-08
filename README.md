@@ -1,7 +1,10 @@
-# AzureArchive 分发包
+# AzureArchive 必要资源
 
-> **第一次来？先读 [《不知道怎么办先看这个》](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/%E4%B8%8D%E7%9F%A5%E9%81%93%E6%80%8E%E4%B9%88%E5%8A%9E%E5%85%88%E7%9C%8B%E8%BF%99%E4%B8%AA.txt)。**
+[**中文**](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+
+> **第一次来？先读 [《不知道怎么办先看这个》](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/START-HERE.txt)。**
 > 三个包分不清的话，每个文件夹里都有一份对应的说明，先读你需要的那个。
+> AzureArchive 官网：<https://aadoc.foxxlight.top/>
 
 ## 一、你该下载哪些
 
@@ -21,45 +24,57 @@
 
 ### Windows 电脑
 
-- **本体**：245.2 MB — [下载](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/AzureArchive_Win_1.0.1.zip)
+- **本体**：245.2 MB — [下载](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/AzureArchive_Win_1.0.1.zip)
 - **资源包**：5.66 GB，共 4 段，全部都要下
-  - [WIN_202412150051.zip.001](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/WIN_202412150051.zip.001) · 1.41 GB
-  - [WIN_202412150051.zip.002](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/WIN_202412150051.zip.002) · 1.41 GB
-  - [WIN_202412150051.zip.003](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/WIN_202412150051.zip.003) · 1.41 GB
-  - [WIN_202412150051.zip.004](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/WIN_202412150051.zip.004) · 1.41 GB
+  - [WIN_202412150051.zip.001](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/WIN_202412150051.zip.001) · 1.41 GB
+  - [WIN_202412150051.zip.002](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/WIN_202412150051.zip.002) · 1.41 GB
+  - [WIN_202412150051.zip.003](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/WIN_202412150051.zip.003) · 1.41 GB
+  - [WIN_202412150051.zip.004](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/WIN_202412150051.zip.004) · 1.41 GB
 
 ### 安卓手机
 
-- **本体**：326.4 MB — [下载](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/AzureArchive_AND_0.8.7.apk)
+- **本体**：326.4 MB — [下载](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/AzureArchive_AND_0.8.7.apk)
 - **资源包**：5.34 GB，共 3 段，全部都要下
-  - [AND_202408202213.zip.001](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/AND_202408202213.zip.001) · 1.78 GB
-  - [AND_202408202213.zip.002](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/AND_202408202213.zip.002) · 1.78 GB
-  - [AND_202408202213.zip.003](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/AND_202408202213.zip.003) · 1.78 GB
+  - [AND_202408202213.zip.001](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/AND_202408202213.zip.001) · 1.78 GB
+  - [AND_202408202213.zip.002](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/AND_202408202213.zip.002) · 1.78 GB
+  - [AND_202408202213.zip.003](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/AND_202408202213.zip.003) · 1.78 GB
 
 ### 苹果手机
 
-- **本体**：171.9 MB — [下载](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/AzureArchive_IOS_0.7.9.2.ipa)
+- **本体**：171.9 MB — [下载](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/AzureArchive_IOS_0.7.9.2.ipa)
 - **资源包**：5.34 GB，共 3 段，全部都要下
-  - [IOS_202408202213.zip.001](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/IOS_202408202213.zip.001) · 1.78 GB
-  - [IOS_202408202213.zip.002](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/IOS_202408202213.zip.002) · 1.78 GB
-  - [IOS_202408202213.zip.003](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/IOS_202408202213.zip.003) · 1.78 GB
+  - [IOS_202408202213.zip.001](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/IOS_202408202213.zip.001) · 1.78 GB
+  - [IOS_202408202213.zip.002](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/IOS_202408202213.zip.002) · 1.78 GB
+  - [IOS_202408202213.zip.003](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/IOS_202408202213.zip.003) · 1.78 GB
 
 ### 可选：额外自定义资源包
 
 完整文件，不用合并。它**不能**用手动安装的方式装，装法看说明文档；里面有解压码，密码在官网。苹果手机可以直接用安卓那份。
 
-- [Win20241023前-20260818.zip](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/Win20241023%E5%89%8D-20260818.zip) · 761.4 MB
-- [And20241023前-20260818.zip](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/And20241023%E5%89%8D-20260818.zip) · 827.2 MB
+- [Win20241023前-20260818.zip](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/Extra-WIN-20241023-to-20260818.zip) · 761.4 MB
+- [And20241023前-20260818.zip](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/Extra-AND-20241023-to-20260818.zip) · 827.2 MB
 
 ### 其他
 
-- [不知道怎么办先看这个.txt](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/%E4%B8%8D%E7%9F%A5%E9%81%93%E6%80%8E%E4%B9%88%E5%8A%9E%E5%85%88%E7%9C%8B%E8%BF%99%E4%B8%AA.txt) · 771 B
-- [migrate.ps1](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/migrate.ps1) · 891 B
-- [生成清单.ps1](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/%E7%94%9F%E6%88%90%E6%B8%85%E5%8D%95.ps1) · 4 KB
-- [电脑端使用说明.txt](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/%E7%94%B5%E8%84%91%E7%AB%AF%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt) · 2 KB
-- [清单生成器.apk](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/%E6%B8%85%E5%8D%95%E7%94%9F%E6%88%90%E5%99%A8.apk) · 4.5 MB
-- [手机端使用说明.txt](https://github.com/kapa159/AzureArchive-dist/releases/download/v1.0.0/%E6%89%8B%E6%9C%BA%E7%AB%AF%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt) · 2 KB
+- [不知道怎么办先看这个.txt](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/START-HERE.txt) · 771 B
+- [migrate.ps1](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/migrate.ps1) · 891 B
+- [生成清单.ps1](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/Generate-Manifest.ps1) · 4 KB
+- [电脑端使用说明.txt](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/README-tool-pc.txt) · 2 KB
+- [清单生成器.apk](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/Manifest-Generator.apk) · 4.5 MB
+- [手机端使用说明.txt](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/README-tool-phone.txt) · 2 KB
 
+### 说明书（多语言）
+
+完整说明另有四个语言版本，在仓库的 `docs/` 目录下：
+
+- [不知道怎么办先看这个](docs/zh/start-here.md)
+- [本体说明](docs/zh/1-main-app.md)
+- [资源包说明](docs/zh/2-resource-pack.md)
+- [AAECP（额外自定义资源包）说明](docs/zh/3-aaecp.md)
+- [清单生成器 · 电脑端](docs/zh/tool-pc.md)
+- [清单生成器 · 手机端](docs/zh/tool-phone.md)
+
+---
 ## 三、资源包分卷怎么合并
 
 1. 把**同一组**的几个分段（001、002、003…）下载到**同一个文件夹**里
@@ -68,7 +83,7 @@
 
 > 少下一段、或者下到不同文件夹，合并都会失败。合并成功后可以删掉那些分段文件。
 
-## 四、安装
+## 四、安装教学
 
 - 电脑端：<https://www.bilibili.com/video/BV17H4y1a7Qo/>
 - 手机端：<https://www.bilibili.com/video/BV1nfHaeuEwq/>
