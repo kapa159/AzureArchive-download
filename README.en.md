@@ -112,13 +112,12 @@ If your connection is unstable, check the SHA256 after downloading — it tells 
 - Download the file locally, then extract it.
 - The Main App and the Resource Pack **must match**. Packs from a different batch will not work with this client.
 - The AAECP extraction password is on the official site, not on this page.
-
 ## 7. Disclaimer
 
-This is an **unofficial** fan-made project for Blue Archive. It is **not affiliated with, endorsed by, or connected to** NEXON Korea Corp., NEXON Games Co., Ltd., Yostar, Inc., NAT GAMES Co., Ltd., or Shanghai Xingxiao Network Technology Co., Ltd.
+This is an **unofficial** fan project for Blue Archive. It is **not affiliated with, endorsed by, or connected to** NEXON Korea Corp., NEXON Games Co., Ltd., Yostar, Inc., NAT GAMES Co., Ltd., or Shanghai Xingxiao Network Technology Co., Ltd.
 
-This page does not host any game files. It only provides download links for the launcher and offline data packages. Asset pack contents originate from the official game; all rights remain with their respective owners. They are mirrored here solely for offline convenience.
+**The resource packs and extra custom resource packs distributed on this page contain game assets from Blue Archive (character sprites, backgrounds, audio, and so on). Those assets remain the property and copyright of their respective rights holders.** They are packaged from the game client for offline use and are provided solely so that the AzureArchive fan tool can run properly.
 
-All game assets, characters, artwork and audio, together with the names "Blue Archive" / "ブルーアーカイブ" / 《蔚蓝档案》, are the property and trademark of the rights holders above.
+This page does **not** distribute the game client itself. Everything here is free of charge; **selling, reselling, or any commercial use is prohibited**, as is offering paid services based on this content. Users are responsible for complying with local laws and for any consequences arising from use of these files.
 
-This project is for **learning and non-commercial use only**. Users are responsible for complying with local laws and for any consequences arising from use.
+If a rights holder requests it, distribution of the affected content will stop and the files will be removed.
