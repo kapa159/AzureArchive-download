@@ -112,3 +112,13 @@ If your connection is unstable, check the SHA256 after downloading — it tells 
 - Download the file locally, then extract it.
 - The Main App and the Resource Pack **must match**. Packs from a different batch will not work with this client.
 - The AAECP extraction password is on the official site, not on this page.
+
+## 7. Disclaimer
+
+This is an **unofficial** fan-made project for Blue Archive. It is **not affiliated with, endorsed by, or connected to** NEXON Korea Corp., NEXON Games Co., Ltd., Yostar, Inc., NAT GAMES Co., Ltd., or Shanghai Xingxiao Network Technology Co., Ltd.
+
+This page does not host any game files. It only provides download links for the launcher and offline data packages. Asset pack contents originate from the official game; all rights remain with their respective owners. They are mirrored here solely for offline convenience.
+
+All game assets, characters, artwork and audio, together with the names "Blue Archive" / "ブルーアーカイブ" / 《蔚蓝档案》, are the property and trademark of the rights holders above.
+
+This project is for **learning and non-commercial use only**. Users are responsible for complying with local laws and for any consequences arising from use.
