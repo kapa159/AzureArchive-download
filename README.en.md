@@ -116,7 +116,7 @@ If your connection is unstable, check the SHA256 after downloading — it tells 
 
 This is an **unofficial** fan project for Blue Archive. It is **not affiliated with, endorsed by, or connected to** NEXON Korea Corp., NEXON Games Co., Ltd., Yostar, Inc., NAT GAMES Co., Ltd., or Shanghai Xingxiao Network Technology Co., Ltd.
 
-**The resource packs and extra custom resource packs distributed on this page contain game assets from Blue Archive (character sprites, backgrounds, audio, and so on). Those assets remain the property and copyright of their respective rights holders.** They are packaged from the game client for offline use and are provided solely so that the AzureArchive fan tool can run properly.
+**The resource packs and extra custom resource packs distributed on this page contain game assets from Blue Archive (character sprites, backgrounds, audio, and so on). Those assets remain the property and copyright of their respective rights holders; **this project does not own them and does not trade or sell them in any way**.** They are packaged from the game client for offline use and are provided solely so that the AzureArchive fan tool can run properly.
 
 This page does **not** distribute the game client itself. Everything here is free of charge; **selling, reselling, or any commercial use is prohibited**, as is offering paid services based on this content. Users are responsible for complying with local laws and for any consequences arising from use of these files.
 
