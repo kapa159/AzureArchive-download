@@ -1,6 +1,7 @@
 # AzureArchive 必要リソース
 
 [中文](README.md) | [English](README.en.md) | **日本語** | [한국어](README.ko.md)
+> 启动器源码（可公开部分）：<https://github.com/kapa159/aa-launcher>
 
 > 初めての方は [「まずはこれを読んでください」](docs/ja/start-here.md) を先にお読みください。
 > 3つのパッケージの区別がつかない場合は、それぞれの説明書をご覧ください。

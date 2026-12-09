@@ -1,6 +1,7 @@
 # AzureArchive Essential Resources
 
 [中文](README.md) | **English** | [日本語](README.ja.md) | [한국어](README.ko.md)
+> 启动器源码（可公开部分）：<https://github.com/kapa159/aa-launcher>
 
 > New here? Read the [Start Here guide](docs/en/start-here.md) first.
 > Cannot tell the three packages apart? Each one has its own guide below.

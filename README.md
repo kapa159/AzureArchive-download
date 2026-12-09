@@ -1,6 +1,7 @@
 # AzureArchive 必要资源
 
 [**中文**](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+> 启动器源码（可公开部分）：<https://github.com/kapa159/aa-launcher>
 
 > **第一次来？先读 [《不知道怎么办先看这个》](https://github.com/kapa159/AzureArchive-download/releases/download/v1.0.0/START-HERE.txt)。**
 > 三个包分不清的话，每个文件夹里都有一份对应的说明，先读你需要的那个。
