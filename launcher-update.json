@@ -2,8 +2,8 @@
   "version": "1.0",
   "versionCode": 1000,
   "apk": "https://github.com/kapa159/aa-launcher/releases/download/v1.0/AA-Launcher-v1.0.apk",
-  "sha256": "d360d8c5accf8487472737de44b0703069d83ca235899dbf2834c92474020bcf",
+  "sha256": "52aa8c8461234ea6186bd0bb869888aa01859098a816c8b8aa4563c534603901",
   "size": 57058857,
-  "notes": "release 签名版（首次公开发布）。从 debug 版换过来需要卸载重装一次。",
+  "notes": "release 签名版：含资源包/额外资源包安装、检查更新、AA 官网入口",
   "publishedAt": "2026-12-09"
 }
